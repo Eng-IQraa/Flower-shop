@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flower Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">🌸 FlowerShop</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html"><i class="fa fa-shopping-cart"></i> Cart</a>
+<a href="dashboard.html"><i class="fa fa-chart-line"></i> Dashboard</a>
+
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Fresh Flowers, Delivered with Love</h1>
+  <p>Perfect flowers for every special moment</p>
+</section>
+
+<section class="products">
+  <div class="product-card">
+    <h3>Rose Bouquet</h3>
+    <span>$10</span>
+    <button onclick="addToCart('Rose Bouquet',10)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <h3>Lily Flowers</h3>
+    <span>$15</span>
+    <button onclick="addToCart('Lily Flowers',15)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <h3>Tulip Set</h3>
+    <span>$12</span>
+    <button onclick="addToCart('Tulip Set',12)">Add to Cart</button>
+  </div>
+  
+
+  <div class="product-card">
+    <h3>White Flowers</h3>
+    <span>$15</span>
+    <button onclick="addToCart('white Flowers',15)">Add to Cart</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
